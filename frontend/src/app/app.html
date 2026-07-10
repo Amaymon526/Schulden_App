@@ -1,0 +1,18 @@
+<div class="app">
+  <header class="topbar">
+    <div class="brand">💶 Schulden-Tracker</div>
+    <nav class="nav">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Dashboard</a>
+      <a routerLink="/schulden" routerLinkActive="active">Schulden</a>
+      <a routerLink="/monat" routerLinkActive="active">Monats-Check</a>
+    </nav>
+  </header>
+
+  @if (svc.error()) {
+    <div class="banner banner-error">{{ svc.error() }}</div>
+  }
+
+  <main class="content">
+    <router-outlet />
+  </main>
+</div>

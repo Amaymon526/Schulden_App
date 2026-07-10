@@ -1,0 +1,15 @@
+{
+  "name": "sculdentacker",
+  "version": "1.0.0",
+  "description": "Simpler Schulden-Tracker: Angular-Frontend + Node/Express-Backend mit CSV-Datenbank",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix frontend install",
+    "start": "concurrently -n backend,frontend -c blue,green \"npm --prefix server start\" \"npm --prefix frontend start\"",
+    "start:backend": "npm --prefix server start",
+    "start:frontend": "npm --prefix frontend start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

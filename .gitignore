@@ -1,0 +1,16 @@
+# Abhängigkeiten
+node_modules/
+
+# Angular Build-Ausgabe & Cache
+dist/
+.angular/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Hinweis: server/data/*.csv wird BEWUSST NICHT ignoriert (Daten gehören ins Repo)
